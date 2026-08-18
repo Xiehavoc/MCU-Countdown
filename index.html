@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doomsday Countdown</title>
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230b0f14' stroke='%2310b981' stroke-width='4'/%3E%3Cpath d='M42 20 L58 20 L78 78 L63 78 L57 60 L38 60 L44 42 L55 42 L50 28 Z M22 55 L35 55 L28 78 L15 78 Z' fill='%2310b981'/%3E%3C/svg%3E"
+    />
+
+    <!-- Import Rajdhani and Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Rajdhani:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="background.css" />
+    <script src="Timer.js" defer></script>
+    <script src="MoviesJS.js" defer></script>
+    <script src="Nav.js" defer></script>
+    <script src="Footer.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">MCU Guide</a>
+
+        <!-- Hamburger Toggle Button -->
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#phase-1" class="nav-item">Phase 1</a></li>
+          <li><a href="#phase-2" class="nav-item">Phase 2</a></li>
+          <li><a href="#phase-3" class="nav-item">Phase 3</a></li>
+          <li><a href="#phase-4" class="nav-item">Phase 4</a></li>
+          <li><a href="#phase-5" class="nav-item">Phase 5</a></li>
+          <li><a href="#phase-6" class="nav-item">Phase 6</a></li>
+        </ul>
+      </div>
+    </nav>
+    <header class="Hero" id="home">
+      <!-- existing HeroBanner and countdown -->
+    </header>
+    <header class="Hero" id="home">
+      <div class="HeroBanner">
+        <h1>Doomsday is Coming!</h1>
+
+        <div class="countdown-container">
+          <div class="time-box">
+            <span id="months" class="num">00</span>
+            <span class="label">MONTHS</span>
+          </div>
+          <span class="separator">:</span>
+
+          <div class="time-box">
+            <span id="days" class="num">00</span>
+            <span class="label">DAYS</span>
+          </div>
+          <span class="separator">:</span>
+
+          <div class="time-box">
+            <span id="hours" class="num">00</span>
+            <span class="label">HOURS</span>
+          </div>
+          <span class="separator">:</span>
+
+          <div class="time-box">
+            <span id="minutes" class="num">00</span>
+            <span class="label">MINUTES</span>
+          </div>
+          <span class="separator">:</span>
+
+          <div class="time-box">
+            <span id="seconds" class="num">00</span>
+            <span class="label">SECONDS</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="Phases">
+      <div class="sectionTitle">
+        <p>how to watch</p>
+        <h1>Mcu catch-up guide</h1>
+      </div>
+
+      <div id="phases-container"></div>
+    </section>
+  </body>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Phases Quick Navigation -->
+      <div class="footer-section">
+        <h4>Phases Quick Links</h4>
+        <div class="footer-phase-links">
+          <a href="#phase-1" class="footer-btn">Phase 1</a>
+          <a href="#phase-2" class="footer-btn">Phase 2</a>
+          <a href="#phase-3" class="footer-btn">Phase 3</a>
+          <a href="#phase-4" class="footer-btn">Phase 4</a>
+          <a href="#phase-5" class="footer-btn">Phase 5</a>
+          <a href="#phase-6" class="footer-btn">Phase 6</a>
+        </div>
+      </div>
+
+      <!-- FAQ & Help Button -->
+      <div class="footer-section">
+        <h4>Guide & Info</h4>
+        <button id="faq-btn" class="faq-open-btn">
+          <span class="faq-icon">?</span> How It Works (FAQ)
+        </button>
+      </div>
+
+      <!-- Developer Credits -->
+      <div class="footer-section developer-info">
+        <h4>Developer</h4>
+        <p>
+          Designed & Built by
+          <span class="initials-badge">Tan, Gian Carlo F.</span>
+        </p>
+        <p class="copyright">
+          MCU Catch-Up Guide &bull; Avengers: Doomsday Prep
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAQ Modal -->
+  <div id="faq-modal" class="modal-backdrop">
+    <div class="modal-box">
+      <button id="modal-close" class="modal-close-btn">&times;</button>
+
+      <h2>Guide & Legend</h2>
+
+      <div class="faq-item">
+        <h3>Color Highlights</h3>
+        <div class="legend-container">
+          <div class="legend-badge red-badge">
+            <span class="dot red-dot"></span>
+            <div class="legend-text">
+              <div class="legend-header">
+                <strong>Red Highlight:</strong>
+                <span class="badge-type red-text">Essential Viewing</span>
+              </div>
+              <p>
+                Crucial to understanding the overarching Multiverse Saga
+                plotlines leading to Doomsday.
+              </p>
+            </div>
+          </div>
+
+          <div class="legend-badge green-badge">
+            <span class="dot green-dot"></span>
+            <div class="legend-text">
+              <div class="legend-header">
+                <strong>Green Highlight:</strong>
+                <span class="badge-type green-text">Optional Viewing</span>
+              </div>
+              <p>
+                Great world-building and side arcs, but skippable if you're
+                short on time.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <h3>How to Navigate</h3>
+        <ul class="faq-instructions">
+          <li>
+            <strong>Browse:</strong> Use the left/right arrow buttons or swipe
+            sideways on mobile to scroll through each phase.
+          </li>
+          <li>
+            <strong>Jump:</strong> Use the top navbar or footer quick links to
+            jump directly to any Phase.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</html>

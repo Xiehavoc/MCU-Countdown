@@ -1,0 +1,523 @@
+[
+  {
+    "phase": "Phase 1",
+    "movies": [
+      {
+        "title": "Iron Man",
+        "year": "2008",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTczNTI2ODUwOF5BMl5BanBnXkFtZTcwMTU0NTIzMw@@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+      {
+        "title": "The Incredible Hulk",
+        "year": "2008",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNzk3MjA1OF5BMl5BanBnXkFtZTcwMTE1Njg2MQ@@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+      {
+        "title": "Iron Man 2",
+        "year": "2010",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYWYyOGQzOGYtMGQ1My00ZWYxLTgzZjktZWYzN2IwYjkxYzM0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+      {
+        "title": "Thor",
+        "year": "2011",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNGZjZjEtYTQzYS00OWUxLThjNGEtMTIwMTE2ZDFlZTZkXkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+      {
+        "title": "Captain America: The First Avenger",
+        "year": "2011",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzUyM2YyY2MtNzNlMS00MWU5LTgxNjAtNzZlNmI2NjU2NDZlXkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "The Avengers",
+        "year": "2012",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      }
+    ]
+  },
+
+  {
+    "phase": "Phase 2",
+    "movies": [
+      {
+        "title": "Iron Man 3",
+        "year": "2013",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjIzMzAzMjQyM15BMl5BanBnXkFtZTcwNzM2NjcyOQ@@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Thor: The Dark World",
+        "year": "2013",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTQyNzAwOTUxOF5BMl5BanBnXkFtZTcwMTE0OTc5OQ@@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Captain America: The Winter Soldier",
+        "year": "2014",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWY1NjFmNDItZDhmOC00NjI1LWE0ZDItMTM0MjBjZThiOTQ2XkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Guardians of the Galaxy",
+        "year": "2014",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BM2ZmNjQ2MzAtNDlhNi00MmQyLWJhZDMtNmJiMjFlOWY4MzcxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Avengers: Age of Ultron",
+        "year": "2015",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Ant-Man",
+        "year": "2015",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjM2NTQ5Mzc2M15BMl5BanBnXkFtZTgwNTcxMDI2NTE@._V1_.jpg",
+        "tint": "green-tint"
+      }
+    ]
+  },
+
+  {
+    "phase": "Phase 3",
+    "movies": [
+      {
+        "title": "Captain America: Civil War",
+        "year": "2016",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjQ0MTgyNjAxMV5BMl5BanBnXkFtZTgwNjUzMDkyODE@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Doctor Strange",
+        "year": "2016",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjgwNzAzNjk1Nl5BMl5BanBnXkFtZTgwMzQ2NjI1OTE@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Guardians of the Galaxy Vol. 2",
+        "year": "2017",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWE5MGI3MDctMmU5Ni00YzI2LWEzMTQtZGIyZDA5MzQzNDBhXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Spider-Man: Homecoming",
+        "year": "2017",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BODY2MTAzOTQ4M15BMl5BanBnXkFtZTgwNzg5MTE0MjI@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Thor: Ragnarok",
+        "year": "2017",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjMyNDkzMzI1OF5BMl5BanBnXkFtZTgwODcxODg5MjI@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Black Panther",
+        "year": "2018",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTg1MTY2MjYzNV5BMl5BanBnXkFtZTgwMTc4NTMwNDI@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Avengers: Infinity War",
+        "year": "2018",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Ant-Man and the Wasp",
+        "year": "2018",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BODVkY2ZmZTAtYzFhMi00YzZlLWE2YWMtMDBiYjY2OTU4ZWM0XkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Captain Marvel",
+        "year": "2019",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZDI1NGU2ODAtNzBiNy00MWY5LWIyMGEtZjUxZjUwZmZiNjBlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Avengers: Endgame",
+        "year": "2019",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Spider-Man: Far From Home",
+        "year": "2019",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzNhNTE0NWQtN2E1Ny00NjcwLTg1YTctMGY1NmMwODJmY2NmXkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      }
+    ]
+  },
+
+  {
+    "phase": "Phase 4",
+    "movies": [
+      {
+        "title": "WandaVIsion",
+        "year": "2021",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZTMxMmM1ODItMTZiMS00NjI1LWEwODctMjQ4ZjY4ODliNDI0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "The Falcon and the Winder Soldier",
+        "year": "2021",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYmJkOGNlNmEtMmQyOS00YjZiLTgxM2EtNmEzNzUzNTU5ODYwXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Loki (Season 1)",
+        "year": "2021",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Black Widow",
+        "year": "2021",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZTMyZTA0ZTItYjY3Yi00ODNjLWExYTgtYzgxZTk0NTg0Y2FlXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "What if...? (Season 1)",
+        "year": "2021",
+        "type": "Disney+ Series",
+        "poster": "https://cdn.marvel.com/content/2x/whatif_lob_crd_01.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "year": "2021",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZmY5MDcyNzAtYzg3MC00MGNlLTg3OGItNmRjYThkZGVlNzAyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Eternals",
+        "year": "2021",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZTBiZjI2M2UtZTNiNy00NmU4LWJiMjYtZjk4MDIzMzhlMjFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Hawkeye",
+        "year": "2021",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGU5ZDBlOTAtOTZmYS00MWE0LTg0NzktNDcxZGJhN2FhZmM2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Spider-Man: No Way Home",
+        "year": "2021",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Moon Knight",
+        "year": "2022",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDAzNmYwZjgtNDc3YS00ZDMyLTk0MjktMTg4MGNmNGU3MjlhXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "year": "2022",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BN2YxZGRjMzYtZjE1ZC00MDI0LThjZmQtZTZmMzVmMmQ2NzBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Ms. Marvel",
+        "year": "2022",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzlkNjBmOWUtOTgzZS00OWIzLThkNWEtZTg5MGY2ODAyYzZjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Thor: Love and Thunder",
+        "year": "2022",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjRiMDhiZjQtNjk5Yi00ZDcwLTkyYTEtMDc1NjdmNjFhNGIzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "I Am Groot (Season 1)",
+        "year": "2022",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzBlODMyZGQtN2QzOS00MDAzLWFjOGQtMGRjN2JmZWM0NWJkXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "She-Hulk: Attorney at Law",
+        "year": "2022",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjg4ZTQ1MjctNzEyMS00YWM2LTk1ZTQtNDU3ZDJjNjhhMDhkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Werewolf by Night",
+        "year": "2022",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BODUzMGFkYzgtYzhjNC00ZmFjLTg3ZTYtYWJkMWRjMzJmYTQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Black Panther: Wakanda Forever",
+        "year": "2022",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYWY5NDY1ZjItZDQxMy00MTAzLTgyOGQtNTQxYjFiMzZjMjUyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "The Guardians of the Galaxy Holiday Special",
+        "year": "2022",
+        "type": "Special Presentation",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZDA3MzdlYTQtMTUxNi00ZjJmLTkyOTYtNDkzYmIzYTJkZjMzXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      }
+    ]
+  },
+
+  {
+    "phase": "Phase 5",
+    "movies": [
+      {
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": "2023",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMThkYWY5ZjQtYjJlMS00MDFmLWFkYzEtODEzZjg5YWFmMGY4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Guardians of the Galaxy Vol. 3",
+        "year": "2023",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BOTJhOTMxMmItZmE0Ny00MDc3LWEzOGEtOGFkMzY4MWYyZDQ0XkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Secret Invasion",
+        "year": "2023",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNmYzYzA2NzMtOTVmMC00ZDY4LThlMDctZmUyN2NlMjQ2ODViXkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Loki (Season 2)",
+        "year": "2021",
+        "type": "Disney+ Series",
+        "poster": "https://i.redd.it/yw2vfpcslreb1.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "The Marvels",
+        "year": "2023",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzczOWM4MzItMWMyOS00ZDczLWIxMzctNzBmYTgzOTI1MzI3XkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "What if...? (Season 2)",
+        "year": "2023",
+        "type": "Disney+ Series",
+        "poster": "https://cdn.marvel.com/content/2x/whatifs2_lob_crd_02.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Echo",
+        "year": "2024",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGFiYzI1ZDctM2U1Zi00ZWI5LWFiMmQtNGU0NTU5MTg3OWM3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Deadpool & Wolverine",
+        "year": "2024",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZTk5ODY0MmQtMzA3Ni00NGY1LThiYzItZThiNjFiNDM4MTM3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Agatha All Along",
+        "year": "2024",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDcyZTNjOTEtNzc5Yy00Y2UzLThkMWYtNTY4YmM4OWI5OTMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "What if...? (Season 3)",
+        "year": "2024",
+        "type": "Disney+ Series",
+        "poster": "https://cdn.marvel.com/content/2x/whatifs3_lob_crd_01.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Captain America: Brave New World",
+        "year": "2025",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDRjY2E0ZmEtN2QwNi00NTEwLWI3MWItODNkMGYwYWFjNGE0XkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Daredevil: Bord Again",
+        "year": "2025",
+        "type": "Disney+ Series",
+        "poster": "https://image.tmdb.org/t/p/original/5Z4VoPAjYmu5CpRVmUPHqmyxVZo.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Thunderbolts*",
+        "year": "2025",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDIzNGUwZmYtODM0Yy00NjA3LTgxOGUtOTY0ZGM5MjBkM2I3XkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Ironheart",
+        "year": "2025",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BN2EzMGZhOTktYjVhZi00NmIwLWIxZDEtNWUxZTQyNjhkYWQ4XkEyXkFqcGc@._V1_.jpg",
+        "tint": "green-tint"
+      }
+    ]
+  },
+
+  {
+    "phase": "Phase 6",
+    "movies": [
+      {
+        "title": "The Fantastic Four: First Steps",
+        "year": "2025",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGM5MzA3MDAtYmEwMi00ZDNiLTg4MDgtMTZjOTc0ZGMyNTIwXkEyXkFqcGc@._V1_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Eyes of Wakanda",
+        "year": "2025",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjhhOTE5ODgtNDFjOS00ZTdlLTgzYjAtNGU1NmM4YzkwYWMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Marvel Zombies",
+        "year": "2025",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Wonder Man",
+        "year": "2026",
+        "type": "Disney+ Series",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDk5YzQ3NjQtNzY3MC00NzM3LWE4NzYtZGRkNDQxYjdiZDkyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Daredevil: Bord Again (Season 2)",
+        "year": "2026",
+        "type": "Disney+ Series",
+        "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsRQIgbUyhaDx0NMckZ2NrY_S3GDNPD0m4MdnqMpyM2jTBQM4qpZvoIoM&s=10",
+        "tint": "green-tint"
+      },
+
+      {
+        "title": "Spider-Man: Brand New Day",
+        "year": "2026",
+        "type": "Movie",
+        "poster": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "tint": "red-tint"
+      },
+
+      {
+        "title": "Avengers: Doomsday",
+        "year": "2026",
+        "type": "Movie",
+        "poster": "https://lumiere-a.akamaihd.net/v1/images/img-76a6a96a-32da-48ae-aa9a-e67da37af10d_0a1ade34.png?region=0,0,1433,2048",
+        "tint": "red-tint"
+      }
+    ]
+  }
+]
